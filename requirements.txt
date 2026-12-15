@@ -1,0 +1,8 @@
+# builders/ and tests/test_v165.py, test_v167.py: Python 3.8+ standard library only
+# tests/test_v174.py
+pandas
+pyarrow
+rdkit
+# analysis/
+numpy
+matplotlib

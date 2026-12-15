@@ -1,0 +1,14 @@
+# SHA-256 of every notebook the builders write (python3 tools/rebuild_and_verify.py checks them);
+# the files marked "shipped" are in this folder, exactly as submitted to Kaggle.
+5f50c1a925af0ddb278e3245ac15063ca5c09319bb8e02878b19c3cfcd89a3f0  casmi26-v152e-nr1-base.ipynb  shipped
+2f318cc6e470397e9b211cf19aa22f3216c72daf41a88394b8e029751783a282  casmi26-v152e-nr1-a30.ipynb
+43db3d60c4bd65c715ba3cacecdb8ea0b39c366aa13643b885c4f6335b54cce4  casmi26-v152e-nr1-ab.ipynb
+fc7b13eab74f6a55cabb02eb441a39a793a195d3a8550610270ca003b34aad78  casmi26-v156e-nr1-k1f.ipynb  shipped
+fd3244e44110a8f73e39d39b1fd1c7b3e78e506f8dc8108fe8f8ebc131a9ea96  casmi26-v157e-nr1-k1lock.ipynb  shipped
+b02e5cbd74cef8f25542b7d0c621623274530f80a8596ed2368415bc03a19243  casmi26-v158e-nr1-k1lock-l15.ipynb
+9471d851698b834bfab6a4c0b89118a15ac2d6fec09d9fe38a491e4f141a754a  casmi26-v165e-nr1-it17.ipynb  shipped
+c8b9726472bc3555d9a86fa53a792c7d790f3d7c51fdf93a24af98d8a98ac5b7  casmi26-v166e-nr1-k1lock-it17.ipynb  shipped
+63ab3e3a3417fe904a61fb8f81cf9556d0144c795f4bd80474fc094cb309123b  casmi26-v167e-nr1-it17b.ipynb
+210e90a9702b7e90bbcca5ad3b8c1843775d5eb1eb52350f4ede5b56c561b493  casmi26-v168e-nr1-k1lock-it17b.ipynb
+c57c4183574b53fddcc40d83b038a7ac2f0556b5653dbfb07153bc6c10e42edf  casmi26-v174e-nr1-k1lock-it17-u3.ipynb  shipped
+5be87054beccc39404e1995a71f01d8d03bcd75ad4712436722ce5565368c529  casmi26-v175e-nr1-k1lock-u3.ipynb  shipped

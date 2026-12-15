@@ -1,0 +1,51 @@
+submission,public,private,final_pick,what_it_is
+casmi26-v174e-nr1-k1lock-it17-u3,0.538,0.386,yes,k1lock + Iter17 + W3 rank-1 unlock
+v175e-nr1,0.536,0.382,,k1lock + W3 rank-1 unlock (notebook casmi26-v175e-nr1-k1lock-u3)
+casmi26-v157e-nr1-k1lock,0.532,0.368,,k1lock (resubmission of the Dec 8 row; same output)
+casmi26-v166e-nr1-k1lock-it17,0.534,0.371,,k1lock + Iter17 (resubmission of the Dec 10 row; same output)
+casmi26-v173e-nr1-k1lock-it17-jn4,0.532,0.372,,k1lock + Iter17 with alpha_jn 1.0 and rrf_alpha 0
+casmi26-v172e-nr1-k1lock-it17-aj85,0.532,0.372,,k1lock + Iter17 with alpha_jn 0.85
+casmi26-v171e-nr1-k1lock-it17-aj65,0.532,0.371,,k1lock + Iter17 with alpha_jn 0.65
+casmi26-v170e-nr1-k1lock-it17-aj10,0.529,0.371,,k1lock + Iter17 with alpha_jn 0.10
+casmi26-v169e-nr1-k1lock-it17-aj25,0.531,0.371,,k1lock + Iter17 with alpha_jn 0.25
+casmi26-v167e-nr1-it17b,0.532,0.370,,Iter17 on the base (calling cell version 2)
+casmi26-v166e-nr1-k1lock-it17,0.534,0.371,,k1lock + Iter17 (alpha_jn 0.45 = the author's default)
+casmi26-v165e-nr1-it17,0.532,0.370,,Iter17 on the base
+casmi26-v164e-nr1-k1lock-mixf,0.530,0.367,,k1lock; ICEBERG/GLACIER weights x1.4 at an unchanged weight sum
+casmi26-v163e-nr1-k1lock-mixn.,0.531,0.368,,k1lock; ICEBERG/GLACIER weights x0.6 at an unchanged weight sum
+casmi26-v160e-nr1-k1lock-ig15,0.530,0.368,,k1lock; ICEBERG/GLACIER weights x1.5
+casmi26-v159e-nr1-k1lock-l075,0.532,0.367,,k1lock; all six scorer weights x0.75
+casmi26-v158e-nr1-k1lock-l15,0.528,0.368,,k1lock; all six scorer weights x1.5
+casmi26-v157e-nr1-k1lock,0.532,0.368,yes,k1lock: six-scorer fusion over the whole top 25; rank 1 put back
+casmi26-v152e-nr1-ab,0.531,0.370,,base; arm b of the neural rank-1 swap live (own cap 15)
+casmi26-v156e-nr1-k1f,0.532,0.370,,k1f: six-scorer fusion over the whole top 25 with rank 1 free (ezberch's step)
+casmi26-v154e-nr1-nlc,0.531,0.364,,base + neutral-loss same-formula rerank (step 1 of ctfxiao's notebook)
+casmi26-v152e-nr1-a30,0.531,0.364,,base; cap of the neural rank-1 swap 15 -> 30
+casmi26-v152e-nr1-base,0.531,0.364,,"base: the public 0.531 notebook (sanpier), code unchanged"
+casmi26-v151e-6p-as355-w6,0.525,0.363,,earlier experiment on the public 0.52x notebooks
+casmi26-v151e-6p-h1n1-w6,0.526,0.362,,earlier experiment on the public 0.52x notebooks
+casmi26-v150e-6p-as355-k2ol,0.524,0.362,,earlier experiment on the public 0.52x notebooks
+casmi26-v150e-6p-h1n1-k2ol,0.525,0.362,,earlier experiment on the public 0.52x notebooks
+casmi26-v150e-6p-h1n1-base,0.526,0.362,,earlier experiment on the public 0.52x notebooks
+casmi26-v148e-rowh-k2ol-s-h1n1,0.525,0.360,,earlier experiment on the public 0.52x notebooks
+casmi26-v148e-rowh-k2ol-s,0.525,0.359,,earlier experiment on the public 0.52x notebooks
+casmi26-v147e-rowh-k2ol-aw,0.520,0.350,,earlier experiment on the public 0.52x notebooks
+casmi26-v147e-rowh-k2ol-h1n1,0.525,0.360,,earlier experiment on the public 0.52x notebooks
+casmi26-v147e-rowh-k2ol,0.525,0.359,,earlier experiment on the public 0.52x notebooks
+casmi26-v146e-k2ol-fclc,0.524,0.358,,earlier experiment on the public 0.52x notebooks
+casmi26-v146e-k2ol-fclc-h1n1,0.525,0.359,,earlier experiment on the public 0.52x notebooks
+casmi26-v145e-k2ol-h1n1,0.525,0.359,,earlier experiment on the public 0.52x notebooks
+casmi26-v145e-k2ol,0.524,0.358,,earlier experiment on the public 0.52x notebooks
+casmi26-v144e-k2o1,0.519,0.364,,earlier experiment on the public 0.51x-0.52x notebooks
+casmi26-v144e-k2o2,0.520,0.364,,earlier experiment on the public 0.51x-0.52x notebooks
+casmi26-v143e-k2,0.523,0.359,,earlier experiment on the public 0.51x-0.52x notebooks
+casmi26-v143e-base,0.521,0.363,,earlier experiment on the public 0.51x-0.52x notebooks
+casmi26-v142e-cr,0.516,0.360,,earlier experiment on the public 0.51x-0.52x notebooks
+casmi26-v142e-k2,0.523,0.360,,earlier experiment on the public 0.51x-0.52x notebooks
+casmi26-v142c-ov2,0.518,0.370,,earlier experiment on the public 0.51x notebooks
+casmi26-v140c-tr4,0.513,0.370,,earlier experiment on the public 0.51x notebooks
+casmi26-v141d-fu2,0.518,0.365,,earlier experiment on the public 0.51x notebooks
+casmi26-v139c-fx10,0.516,0.368,,earlier experiment on the public 0.51x notebooks
+casmi26-v139c-fx25,0.515,0.367,,earlier experiment on the public 0.51x notebooks
+casmi26-v138c-fu3,0.516,0.367,,earlier experiment on the public 0.51x notebooks
+casmi26-v138c-fu2w,0.518,0.370,,earlier experiment on the public 0.51x notebooks
